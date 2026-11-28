@@ -4,8 +4,8 @@
 
 - It should look like a stock Pebble app, at home on the watch.
 - System fonts, stock components and official system icons.
-- Black and white by default, because it is usually the most readable. Colour is fine, but only where it earns its place.
-- One exception: I draw my own time bar, because the stock status bar is too small to read.
+- Black and white by default, because it is usually the most readable. Colour is fine, but use it sparingly and for a reason.
+- One exception to stock: I draw my own time bar, because the stock status bar is too small to read.
 - No empty black bands at the top or edges of the screen.
 - Readability first. Bold for the main text, regular weight for secondary text.
 - Make text quieter with weight and size, not with grey.
