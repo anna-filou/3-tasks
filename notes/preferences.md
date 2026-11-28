@@ -1,11 +1,10 @@
 # My preferences for Pebble apps
 
-For whoever helps me build the next one.
-
 ## Look
 
 - It should look like a stock Pebble app, at home on the watch.
-- System fonts, stock components and official system icons. Black and white.
+- System fonts, stock components and official system icons.
+- Black and white by default, because it is usually the most readable. Colour is fine, but only where it earns its place.
 - One exception: I draw my own time bar, because the stock status bar is too small to read.
 - No empty black bands at the top or edges of the screen.
 - Readability first. Bold for the main text, regular weight for secondary text.
@@ -24,7 +23,11 @@ For whoever helps me build the next one.
 ## Settings page
 
 - Stock Clay. Custom pieces must look like stock Clay.
-- Buttons stay recognisably Pebble orange, with text I can read.
+- Main buttons (Save and the like) always use these colours:
+  - Resting: black text on `#FF7E4D`.
+  - Pressed: black text on `#FF5F5F`.
+- Why: stock Clay uses white text on `#FF4700`, which is hard to read (contrast 3.41:1). Black on this lighter orange is 8.34:1 and still reads as Pebble orange. A darker orange looked disabled, and a lighter one stopped looking like Pebble.
+- Set them once for every main button, as in `src/pkjs/page-style.js` in this project.
 
 ## Working with me
 
