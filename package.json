@@ -1,0 +1,57 @@
+{
+  "name": "pebble-tasks",
+  "author": "PET Projects",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "3 Tasks",
+    "uuid": "f85d4c4e-df59-4142-ba51-13d10d58861e",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "TASKS",
+      "JS_READY",
+      "WATCH_VERSION",
+      "DONE_IDS",
+      "LIST_VERSION",
+      "LIST_TOTAL",
+      "CHUNK_FIRST",
+      "CHUNK_TEXT"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "ICON_CHECK",
+          "file": "images/action_bar_icon_check.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "ICON_DISMISS",
+          "file": "images/action_bar_icon_dismiss.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        }
+      ]
+    },
+    "capabilities": [
+      "configurable"
+    ]
+  }
+}
