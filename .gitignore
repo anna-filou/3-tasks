@@ -12,8 +12,6 @@ node_modules/
 # Editor and AI-assistant settings for this computer.
 .claude/
 .cursor/
-AGENTS.md
-CLAUDE.md
 
 # A personal comparison picture that shows another developer's app.
 design/before-after.png

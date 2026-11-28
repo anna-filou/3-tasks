@@ -51,6 +51,7 @@ src/pkjs/page-style.js   button colours on the settings page
 resources/images/        launcher icon and action bar icons
 design/                  store icons and banner
 screenshots/             store screenshots
+notes/                   preferences and reference notes
 ```
 
 ## Credits
