@@ -27,7 +27,16 @@
   - Resting: black text on `#FF7E4D`.
   - Pressed: black text on `#FF5F5F`.
 - Why: stock Clay uses white text on `#FF4700`, which is hard to read (contrast 3.41:1). Black on this lighter orange is 8.34:1 and still reads as Pebble orange. A darker orange looked disabled, and a lighter one stopped looking like Pebble.
-- Set them once for every main button, as in `src/pkjs/page-style.js` in this project.
+- Set them once for every main button, not button by button. In Clay, a custom function can add one style rule like this:
+
+```css
+.button.primary, .button[type=submit], button.primary, button[type=submit] {
+  background-color: #FF7E4D; color: #000000;
+}
+.button.primary:active, .button[type=submit]:active, button.primary:active, button[type=submit]:active {
+  background-color: #FF5F5F;
+}
+```
 
 ## Working with me
 
