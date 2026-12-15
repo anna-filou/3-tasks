@@ -82,7 +82,7 @@ src/c/pebble-tasks.c     - The watch app
 src/pkjs/index.js        - Phone side: stores the list, syncs with the watch
 src/pkjs/config.js       - The settings page, described for Clay
 src/pkjs/textarea.js     - Multi-line text box (a Clay custom component)
-src/pkjs/page-style.js   - Button colours on the settings page
+src/pkjs/page-style.js   - Settings page fixes over stock Clay: button colours, full-width items (the template, see "Settings page (Clay)")
 resources/images/        - Launcher icon and action bar icons
 design/                  - Store icons, banner and icon drawings
 screenshots/             - Store screenshots (emery_*.png / .gif)
@@ -177,6 +177,30 @@ here and copy the section to the other repos.
   (Apache 2.0). The 25x25 ones are drawn on a pixel grid: rendered 1:1 in a
   browser and made black on transparent, they become clean PNGs. Credit them
   in the README.
+
+### Settings page (Clay)
+
+- Start every Clay settings page from `src/pkjs/page-style.js` in 3 Tasks or
+  Dial Timer (in Notes++ the same rules are part 1 and 3 of
+  `page-script.js`). Pass it to Clay as the custom function:
+  `new Clay(clayConfig, pageStyle)`. It is a template: copy it whole.
+- What it fixes: Clay pads every item in a section 0.75rem on each side, and
+  each component's own style removes that padding again (selects, toggles,
+  inputs, colours, sliders) with a rule of the same strength. In the Pebble
+  app on the phone, Clay's main stylesheet can end up after those rules, so
+  they lose and the items look nested twice, with tap highlights that stop
+  short of the section's edges (Carbon Weather has the same fault). The
+  template's rules are one class (or the form's id) stronger, so they win in
+  any order. It also gives primary buttons (Save) black text on a lighter
+  orange, for contrast.
+- A custom component (such as `textarea.js`) that should span its section
+  needs the same strength: `.section > .component.component-<name>
+  { padding: 0; }`.
+- Desktop browsers show the page correctly either way, so test the phone's
+  order: dump the page (see "The emulator in a headless cloud session"),
+  open it with Playwright, move the longest `<style>` to the end of `<head>`
+  and check that `getComputedStyle` gives each `.section > .component` the
+  padding it had before.
 
 ### The emulator in a headless cloud session
 

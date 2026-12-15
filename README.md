@@ -49,7 +49,7 @@ src/c/pebble-tasks.c     the watch app
 src/pkjs/index.js        phone side: stores the list and syncs with the watch
 src/pkjs/config.js       the settings page
 src/pkjs/textarea.js     multi-line text box for the settings page
-src/pkjs/page-style.js   button colours on the settings page
+src/pkjs/page-style.js   settings page: button colours, full-width items
 resources/images/        launcher icon and action bar icons
 design/                  store icons and banner
 screenshots/             store screenshots

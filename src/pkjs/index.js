@@ -22,7 +22,7 @@ var pageStyle = require('./page-style');
 
 // We handle opening and closing the settings page ourselves (below) instead of
 // letting Clay send the box's text straight to the watch. pageStyle sets the
-// button colours on the page.
+// button colours and keeps items full width (see page-style.js).
 var clay = new Clay(clayConfig, pageStyle, { autoHandleEvents: false });
 clay.registerComponent(textareaComponent);
 
