@@ -86,7 +86,7 @@ Done on the Developer Dashboard: https://developer.repebble.com/dashboard
 | Banner | 720×320 | Optional, top of the listing |
 
 - **The first screenshot is the app's picture in lists.** Mine is a GIF.
-- **Two names**: `displayName` in `package.json` is the name on the watch. The store's "App name" is typed in separately.
+- **One name**: the store's "App name" is also the name in the watch's launcher for anyone who installs from the store. `displayName` in `package.json` only names a sideloaded .pbw. Keep them the same. (This note used to say they were separate; it only looked true because both were "3 Tasks".)
 - **Developer name**: set on the dashboard and editable there. The `pebble publish` command creates the account without asking for a name, and always publishes as public.
 - **Visibility**: Listed (public), Unlisted (link only), Hidden.
 - **Search** matches words in the name and the description. Names count for more. "todo" and "to-do" are different words to it.
