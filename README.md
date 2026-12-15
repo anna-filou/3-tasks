@@ -1,5 +1,7 @@
 # 3 Tasks
 
+[![Get it on the Pebble App Store](https://img.shields.io/badge/Get_it_on-Pebble_App_Store-55AAFF)](https://apps.repebble.com/3-tasks_6c4070f4bcae4887863f6ac1)
+
 Focus on your top tasks. A Pebble Time 2 app that shows three tasks at a time,
 one beside each button.
 
